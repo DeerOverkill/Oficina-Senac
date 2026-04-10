@@ -1,0 +1,16 @@
+:root {
+  /* 60% - Base/Background (Cinza Escuro) */
+  --color-primary: #1A1C1E; 
+  --color-surface: #242629; /* Uma variação leve para cards */
+
+  /* 30% - Content/Secondary (Branco Azulado) */
+  --color-secondary: #F0F4F8;
+  --text-main: #F0F4F8;
+
+  /* 10% - Accent/Action (Índigo quase Púrpura) */
+  --color-accent: #5D3FD3;
+  --color-accent-hover: #4B32A8;
+  
+  /* Tipografia */
+  --font-main: 'Inter', sans-serif;
+}
